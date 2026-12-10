@@ -1,0 +1,18 @@
+{
+  "name": "CarSpend — Car Expense Tracker",
+  "short_name": "CarSpend",
+  "description": "Track fuel, service, and every cost of your car.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
